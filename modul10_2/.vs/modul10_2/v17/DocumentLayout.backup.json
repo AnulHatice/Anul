@@ -1,0 +1,73 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\hatic\\OneDrive\\Desktop\\Nesne\\modul10_2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6E7225BE-1BB1-45E6-933E-975387CCE833}|modul10_2.csproj|c:\\users\\hatic\\onedrive\\desktop\\nesne\\modul10_2\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E7225BE-1BB1-45E6-933E-975387CCE833}|modul10_2.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E7225BE-1BB1-45E6-933E-975387CCE833}|modul10_2.csproj|c:\\users\\hatic\\onedrive\\desktop\\nesne\\modul10_2\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6E7225BE-1BB1-45E6-933E-975387CCE833}|modul10_2.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E7225BE-1BB1-45E6-933E-975387CCE833}|modul10_2.csproj|c:\\users\\hatic\\onedrive\\desktop\\nesne\\modul10_2\\northwind.dbml||{B465B5AD-8799-4507-B90A-EE29ACF36AF9}|",
+      "RelativeMoniker": "D:0:0:{6E7225BE-1BB1-45E6-933E-975387CCE833}|modul10_2.csproj|solutionrelative:northwind.dbml||{B465B5AD-8799-4507-B90A-EE29ACF36AF9}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 444,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Northwind.dbml",
+              "DocumentMoniker": "C:\\Users\\hatic\\OneDrive\\Desktop\\Nesne\\modul10_2\\Northwind.dbml",
+              "RelativeDocumentMoniker": "Northwind.dbml",
+              "ToolTip": "C:\\Users\\hatic\\OneDrive\\Desktop\\Nesne\\modul10_2\\Northwind.dbml",
+              "RelativeToolTip": "Northwind.dbml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001722|",
+              "WhenOpened": "2026-05-23T17:30:47.64Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\hatic\\OneDrive\\Desktop\\Nesne\\modul10_2\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MainWindow.xaml",
+              "ToolTip": "C:\\Users\\hatic\\OneDrive\\Desktop\\Nesne\\modul10_2\\MainWindow.xaml",
+              "RelativeToolTip": "MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-23T17:23:16.625Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\hatic\\OneDrive\\Desktop\\Nesne\\modul10_2\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\hatic\\OneDrive\\Desktop\\Nesne\\modul10_2\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T17:23:15.923Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
